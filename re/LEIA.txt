@@ -1,0 +1,2 @@
+Pasta onde o 4_gerar_loader.bat grava o loader (86_MLC_LLF_MINIMO.bin e upload_86_MLC_LLF_MINIMO.bin).
+Os .bin nao sao versionados: sao derivados do firmware da Alcor, que nao e distribuido aqui.

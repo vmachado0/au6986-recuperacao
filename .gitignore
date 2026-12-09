@@ -1,0 +1,12 @@
+venv/
+wheels/
+alcormp/
+dump/
+recuperado/
+resultado_*/
+re/*.bin
+*.log
+log_*.txt
+*_log.txt
+zadig.exe
+__pycache__/
